@@ -1,10 +1,9 @@
-"""Задача 1.10 — клас Library (використовує Book з задачі 1.4)."""
+
 
 from book import Book
 
 
 class Library:
-    """Бібліотека, що зберігає список книг."""
 
     def __init__(self) -> None:
         self.books: list[Book] = []
